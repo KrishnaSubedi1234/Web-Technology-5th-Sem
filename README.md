@@ -1,2 +1,2 @@
-# Web-Technology-CSIT-2081-Batch
-Template repository for web technology lab submission
+# Web-Technology-CSIT-Vth-Sem
+Repository for web technology lab submission
