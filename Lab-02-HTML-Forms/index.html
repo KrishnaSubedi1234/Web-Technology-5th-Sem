@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Student Information Table and Registration Form</h1>
+    </header>
+    <nav>
+        <a href="#form">Go to form</a>
+        <a href="#table">Go to table</a>
+        
+    </nav>
+    <main >
+        <h2>Student Information Table</h2>
+        <table id="table" border="2" cellspacing="0">
+            <thead>
+                <tr>
+                    <th rowspan="2">Roll No.</th>
+                    <th rowspan="2">Name</th>
+                    <th  rowspan="2">Address</th>
+                    <th colspan="5">Marks in Subjects</th>
+                </tr>
+                <tr>
+                    <td>Web Technology</td>
+                    <td>Simulation & Modeling</td>
+                    <td>Cryptography</td>
+                    <td>SAD</td>
+                    <td>DAA</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Ram</td>
+                    <td>KTM</td>
+                    <td>45</td>
+                    <td>50</td>
+                    <td>50</td>
+                    <td>50</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Sita</td>
+                    <td>BKT</td>
+                    <td>49</td>
+                    <td>49</td>
+                    <td>49</td>
+                    <td>49</td>
+                    <td>49</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Hari</td>
+                    <td>HTD</td>
+                    <td>37</td>
+                    <td>37</td>
+                    <td>37</td>
+                    <td>37</td>
+                    <td>37</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Shyam</td>
+                    <td>POK</td>
+                    <td>51</td>
+                    <td>51</td>
+                    <td>51</td>
+                    <td>51</td>
+                    <td>51</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Gita</td>
+                    <td>LAL</td>
+                    <td>54</td>
+                    <td>51</td>
+                    <td>55</td>
+                    <td>52</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Rita</td>
+                    <td>KTM</td>
+                    <td>34</td>
+                    <td>25</td>
+                    <td>45</td>
+                    <td>42</td>
+                    <td>12</td>
+                </tr>
+                <tfoot>
+                    <tr>
+                        <th colspan="3">Total</th>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>100</td>
+                        <td>100</td>
+                    </tr>
+                </tfoot>
+            </tbody>
+        </table>
+        <br>
+        <br>
+        <h2>Student Registration Form</h2>
+        <form id="form" action="#" method="post">
+            <label for="fname">Full Name:</label>
+            <input type="text" name="fname" id="fname" placeholder="Enter your fullname">
+            <br><br>
+
+            <label for="address">Address:</label>
+            <textarea name="address" id="address" rows="2"></textarea>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email">
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" name="phone" id="phone" minlength="10">
+            <br><br>
+
+            <label for="DOB">Data Of Birth:</label>
+            <input type="date" name="DOB" id="DOB" value="2000-01-01">
+            <br><br>
+
+            Gender:
+            <br>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="other">Other</label>
+            <input type="radio" name="gender" id="other" value="other">
+            <br><br>
+
+            
+        </form>
+    </main>
+
+</body>
+</html>
